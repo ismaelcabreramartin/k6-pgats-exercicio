@@ -1,0 +1,93 @@
+       output: -
+
+     scenarios: (100.00%) 2 scenarios, 150 max VUs, 2m15s max duration (incl. graceful stop):
+              * modelo_fechado: Up to 10 looping VUs for 40s over 3 stages (gracefulRampDown: 10s, exec: fluxoFechado, gracefulStop: 30s)
+              * modelo_aberto: Up to 15.00 iterations/s for 55s over 5 stages (maxVUs: 40-150, exec: fluxoAberto, startTime: 50s, gracefulStop: 30s)
+
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.99' rate=84.60%
+
+    get_orders_failed
+    ✗ 'rate<0.01' rate=24.53%
+
+    get_products_duration
+    ✗ 'p(95)<400' p(95)=2595.38056
+
+    get_search_products_duration
+    ✗ 'p(95)<400' p(95)=3409.80256
+
+    http_req_duration{scenario:modelo_fechado}
+    ✓ 'p(95)<400' p(95)=84.78ms
+
+    http_req_failed{scenario:modelo_fechado}
+    ✗ 'rate<0.01' rate=3.17%
+
+    post_orders_failed
+    ✗ 'rate<0.01' rate=83.23%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 3424   30.740849/s
+    checks_succeeded...: 84.60% 2897 out of 3424
+    checks_failed......: 15.39% 527 out of 3424
+
+    ✓ setup - API disponível (status 200)
+    ✓ POST /auth/register - status 201
+    ✓ POST /auth/login - status 200
+    ✓ GET /products - status 200
+    ✓ GET /search/products - status 200
+    ✓ POST /cart/items - status 201
+    ✗ POST /orders - status 201
+      ↳  16% — ✓ 82 / ✗ 407
+    ✗ GET /orders - status 200
+      ↳  75% — ✓ 369 / ✗ 120
+
+    CUSTOM
+    get_orders_duration....................: avg=544.805909  min=51.4875  med=288.9858  max=1951.5602 p(90)=1526.65948 p(95)=1796.04608
+    get_orders_failed......................: 24.53% 120 out of 489
+    get_orders_last_body_length............: 12     min=12          max=202 
+    get_orders_reqs........................: 489    4.390267/s
+    get_products_duration..................: avg=1207.206488 min=50.3498  med=1153.2033 max=3159.1251 p(90)=2402.44776 p(95)=2595.38056
+    get_products_failed....................: 0.00%  0 out of 489
+    get_products_last_body_length..........: 1850   min=1764        max=1968
+    get_products_reqs......................: 489    4.390267/s
+    get_search_products_duration...........: avg=1510.805065 min=56.0617  med=1290.9884 max=4648.2557 p(90)=3350.2272  p(95)=3409.80256
+    get_search_products_failed.............: 0.00%  0 out of 489
+    get_search_products_last_body_length...: 3685   min=3513        max=3793
+    get_search_products_reqs...............: 489    4.390267/s
+    post_orders_duration...................: avg=801.578054  min=51.7825  med=521.6585  max=3578.999  p(90)=2340.59416 p(95)=2503.1309 
+    post_orders_failed.....................: 83.23% 407 out of 489
+    post_orders_last_body_length...........: 55     min=55          max=190 
+    post_orders_reqs.......................: 489    4.390267/s
+
+    HTTP
+    http_req_duration......................: avg=950.37ms    min=1.01ms   med=528.97ms  max=5.36s     p(90)=2.53s      p(95)=3.15s     
+      { expected_response:true }...........: avg=980.77ms    min=1.01ms   med=531.79ms  max=5.36s     p(90)=2.62s      p(95)=3.18s     
+      { scenario:modelo_fechado }..........: avg=51.7ms      min=1.04ms   med=56.34ms   max=127.78ms  p(90)=71.67ms    p(95)=84.78ms   
+    http_req_failed........................: 15.38% 527 out of 3425
+      { scenario:modelo_fechado }..........: 3.17%  10 out of 315
+    http_reqs..............................: 3425   30.749827/s
+
+    EXECUTION
+    dropped_iterations.....................: 110    0.987586/s
+    iteration_duration.....................: avg=7.3s        min=311.36ms med=7.58s     max=16.28s    p(90)=13.86s     p(95)=14.58s    
+    iterations.............................: 489    4.390267/s
+    vus....................................: 12     min=0           max=145 
+    vus_max................................: 149    min=40          max=149 
+
+    NETWORK
+    data_received..........................: 3.8 MB 34 kB/s
+    data_sent..............................: 726 kB 6.5 kB/s
+
+
+
+
+running (1m51.4s), 000/149 VUs, 489 complete and 0 interrupted iterations
+modelo_fechado ✓ [======================================] 00/10 VUs    40s 
+modelo_aberto  ✓ [======================================] 000/149 VUs  55s  01.22 iters/s
+ERRO[0111] thresholds on metrics 'checks, get_orders_failed, get_products_duration, get_search_products_duration, http_req_failed{scenario:modelo_fechado}, post_orders_failed' have been crossed 
