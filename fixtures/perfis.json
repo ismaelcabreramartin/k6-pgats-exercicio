@@ -1,0 +1,127 @@
+[
+  {
+    "nome": "Ana Souza",
+    "senha": "senha123",
+    "busca": "Notebook"
+  },
+  {
+    "nome": "Bruno Lima",
+    "senha": "senha123",
+    "busca": "Smartphone"
+  },
+  {
+    "nome": "Carla Dias",
+    "senha": "senha123",
+    "busca": "Headphone"
+  },
+  {
+    "nome": "Diego Alves",
+    "senha": "senha123",
+    "busca": "Gaming"
+  },
+  {
+    "nome": "Elisa Rocha",
+    "senha": "senha123",
+    "busca": "Monitor"
+  },
+  {
+    "nome": "Fábio Costa",
+    "senha": "senha123",
+    "busca": "Livro"
+  },
+  {
+    "nome": "Gabriela Nunes",
+    "senha": "senha123",
+    "busca": "Cadeira"
+  },
+  {
+    "nome": "Hugo Pires",
+    "senha": "senha123",
+    "busca": "Camera"
+  },
+  {
+    "nome": "Isabela Melo",
+    "senha": "senha123",
+    "busca": "Smart TV"
+  },
+  {
+    "nome": "João Ramos",
+    "senha": "senha123",
+    "busca": "Running"
+  },
+  {
+    "nome": "Karen Teixeira",
+    "senha": "senha123",
+    "busca": "Notebook"
+  },
+  {
+    "nome": "Lucas Prado",
+    "senha": "senha123",
+    "busca": "Smartphone"
+  },
+  {
+    "nome": "Marina Faria",
+    "senha": "senha123",
+    "busca": "Headphone"
+  },
+  {
+    "nome": "Nelson Cunha",
+    "senha": "senha123",
+    "busca": "Gaming"
+  },
+  {
+    "nome": "Olívia Barros",
+    "senha": "senha123",
+    "busca": "Monitor"
+  },
+  {
+    "nome": "Paulo Viana",
+    "senha": "senha123",
+    "busca": "Livro"
+  },
+  {
+    "nome": "Quênia Duarte",
+    "senha": "senha123",
+    "busca": "Cadeira"
+  },
+  {
+    "nome": "Rafael Moura",
+    "senha": "senha123",
+    "busca": "Camera"
+  },
+  {
+    "nome": "Sofia Cardoso",
+    "senha": "senha123",
+    "busca": "Smart TV"
+  },
+  {
+    "nome": "Tiago Araújo",
+    "senha": "senha123",
+    "busca": "Running"
+  },
+  {
+    "nome": "Úrsula Reis",
+    "senha": "senha123",
+    "busca": "Notebook"
+  },
+  {
+    "nome": "Vitor Gomes",
+    "senha": "senha123",
+    "busca": "Smartphone"
+  },
+  {
+    "nome": "Wanda Freitas",
+    "senha": "senha123",
+    "busca": "Headphone"
+  },
+  {
+    "nome": "Xavier Lopes",
+    "senha": "senha123",
+    "busca": "Gaming"
+  },
+  {
+    "nome": "Yara Campos",
+    "senha": "senha123",
+    "busca": "Monitor"
+  }
+]
